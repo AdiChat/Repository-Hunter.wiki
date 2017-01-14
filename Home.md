@@ -10,7 +10,7 @@
 The application provides 5 kinds of services: 
 * **Fun Facts**
 * **Embeddable GitHub Contribution graph**
-* **Compare 2 GitHub profiles**
+* **Compare two GitHub profiles**
 * **Find the best coder at an organization**
 * **Profile Presentation**
 
