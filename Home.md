@@ -7,9 +7,11 @@
 
 ![alt text](https://github.com/AdiChat/Repository-Hunter/blob/master/Preview/repository_hunter_1.3.gif " The view of the application")<br>
 
-The application provides 3 kinds of services: 
+The application provides 5 kinds of services: 
 * **Fun Facts**
 * **Embeddable GitHub Contribution graph**
+* **Compare 2 GitHub profiles**
+* **Find the best coder at an organization**
 * **Profile Presentation**
 
 * The first engaging feature is the **_Fun Facts_**. This meets the curiosity of a human to peek into the progress/ work accomplished by other users. Several engaging facts are presented which when observed closely provides deep insights into the mind of our fellow GitHub users. Some instances of engaging features are the list of most commented issues in GitHub, the list of oldest issues in GitHub, some of the most popular developers in GitHub and others. Some deep insights are:
@@ -24,7 +26,11 @@ The application provides 3 kinds of services:
 ![alt text](https://github.com/AdiChat/Repository-Hunter/blob/master/Preview/adichat.jpg " The view of the contribution graph")<br>
 Check out your graph and embed it today : **[here](http://repository-hunter.herokuapp.com/contribution)** 
 
-* The third one is a user profile presentation service where the public profile details such as some users following the concerned user, some users being followed by the concerned user, the language usage distribution and some public information is displayed in an exciting way. Check your profile [today](http://repository-hunter.herokuapp.com/). 
+* The third feature is **GitHub Compare**. You can compare two GitHub accounts and find out who is :medal_sports:stronger💪 ? Yes, I know comparing two entities is not morally correct yet it is quite fun to see who's ahead? Take this as a disclaimer. 
+
+* The fourth feature is **GitHub master of the Organization**. You can find the ranking of all public members of an organization and thus, there is an entity that dominates the ranking and hence, is the best 🏆 coder in the organization.
+
+* The fifth one is a **user profile presentation service** where the public profile details such as some users following the concerned user, some users being followed by the concerned user, the language usage distribution and some public information is displayed in an exciting way. Check your profile [today](http://repository-hunter.herokuapp.com/). 
 
 ####Use the app [here](http://repository-hunter.herokuapp.com/)<br>
 
