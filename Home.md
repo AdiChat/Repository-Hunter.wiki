@@ -5,7 +5,7 @@
 
 ###Making GitHub:octocat: more socially engaging 🎮 and fun 🍥 for all 👦 + 👧 + 👴 + 👶 + 🐮 + 🐦 + 🐱 ...<br>
 
-![alt text](https://github.com/AdiChat/Repository-Hunter/blob/master/Preview/preview_1.2.0.gif " The view of the application")<br>
+![alt text](https://github.com/AdiChat/Repository-Hunter/blob/master/Preview/repository_hunter_1.3.gif " The view of the application")<br>
 
 The application provides 3 kinds of services: 
 * **Fun Facts**
