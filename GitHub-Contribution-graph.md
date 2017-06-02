@@ -1,4 +1,4 @@
-# **_Embeddable GitHub Contribution graph_** 📅. 
+# **_GitHub Contribution graph_** 📅. 
 
 This allows anyone to embed their contribution graph in any web application. Get your graph today ! 
 
