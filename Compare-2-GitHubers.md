@@ -6,7 +6,7 @@ Yes, comparing two entities is super sad 😞  yet it is quite fun to :rofl: see
 
 Use this feature [here](http://repository-hunter.herokuapp.com/compare)
 
-![GitHub Compare](https://github.com/AdiChat/Repository-Hunter/blob/master/Preview/repository_hunter_1.3.gif)
+![GitHub Compare](https://github.com/AdiChat/Repository-Hunter/blob/master/Preview/github_compare.gif)
 
 This takes into account the number of followers, age on GitHub, stars on repositories, forks on repositories and number of repositories as well with different weightage. 
 
