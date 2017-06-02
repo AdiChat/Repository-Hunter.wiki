@@ -1,4 +1,4 @@
-# **user profile presentation service** :person_fencing: 
+# **User profile presentation service** :person_fencing: 
 
 Public profile details such as some users following the concerned user, some users being followed by the concerned user, the language usage distribution and some public information is displayed in an exciting way. 
 
