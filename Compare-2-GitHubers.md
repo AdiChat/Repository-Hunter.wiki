@@ -4,7 +4,7 @@ You can compare two GitHub accounts and find out who is :medal_sports: strongerð
  
 Yes, comparing two entities is super sad ðŸ˜ž  yet it is quite fun to :rofl: see who's ahead? 
 
-Use this feature [here](http://repository-hunter.herokuapp.com/)
+Use this feature [here](http://repository-hunter.herokuapp.com/compare)
 
 ![GitHub Compare](https://github.com/AdiChat/Repository-Hunter/blob/master/Preview/repository_hunter_1.3.gif)
 
