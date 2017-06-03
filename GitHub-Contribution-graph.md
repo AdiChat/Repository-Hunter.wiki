@@ -2,6 +2,8 @@
 
 This allows anyone to embed their contribution graph in any web application. Get your graph today ! 
 
+Give this repository a star :star2:
+
 The best part is the even if your graph has been removed as happened with _[Ciro Santilli](https://github.com/cirosantilli)_ several years ago, still you will be able to **see your long lost graph** and save it for warm memories. 
 
 Here is my saved contribution graph: <br>
