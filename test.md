@@ -37,6 +37,18 @@ Check out your graph and embed it today: **[here](http://repository-hunter.herok
 
 * The fifth feature is 🎉 **GitHub master of the Organization** :1st_place_medal:. You can find the ranking of all public members of an organization and thus, there is an entity that dominates the ranking and hence, is the best 🏆 coder in the organization.
 
+The top five contributors at **Google** are:
+
+| Rank | Score | User |
+|:----:|:-----:|:----:|
+| 1 | 169.84 | [keyboardsurfer](https://github.com/keyboardsurfer) :1st_place_medal: 
+| 2 | 136.01 | [spf13](https://github.com/spf13) 
+| 3 | 126.47 | [philipwalton](https://github.com/philipwalton) 
+| 4 | 119.82 | [igrigorik](https://github.com/igrigorik) 
+| 5 | 119.42 | [jverkoey](https://github.com/jverkoey) 
+
+See the full list [here](https://github.com/AdiChat/Repository-Hunter/wiki/Rank-List-at-Google). Take a look at the ranking list of **DuckDuckGo** [here](https://github.com/AdiChat/Repository-Hunter/wiki/Rank-List-at-DuckDuckGo).
+
 * The sixth one is a 🎉 **user profile presentation service** :person_fencing: where the public profile details such as some users following the concerned user, some users being followed by the concerned user, the language usage distribution and some public information is displayed in an exciting way. Check your profile [today](http://repository-hunter.herokuapp.com/). 
 
 #### Use the app [here](http://repository-hunter.herokuapp.com/)<br>
