@@ -16,9 +16,9 @@ The application provides 6 kinds of services:
 * **Profile Presentation**
 
 * The first feature is 🎉 **Believe it or not**🎉. It explores some of the mysterious corners at GitHub such as:
-  * A man who has been committing for over 100 years.
-  * A 16-year-old issue on 9-year-old GitHub using 12-year-old Git
-  * A man with no contribution graph.
+  * A man who has been committing for over **100 years**.
+  * A **16-year-old issue** on 9-year-old GitHub using 12-year-old Git
+  * A man with **no contribution graph**.
   * A human with a name that extends vertically indefinitely and much more. 
 
 * The second engaging feature is the 🎉 **_Fun Facts_** 🎉. This meets the curiosity of a human to peek into the progress/ work accomplished by other users. Several engaging facts are presented which when observed closely provides deep insights into the mind of our fellow GitHub users. Some instances of engaging features are the list of most commented issues in GitHub, the list of oldest issues in GitHub, some of the most popular developers in GitHub and others. Some deep insights are:
