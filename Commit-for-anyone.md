@@ -13,3 +13,8 @@ Following this, try pushing a commit on GitHub from your terminal and enjoy! You
 Read the full article [here](https://hackernoon.com/believe-it-or-not-github-edition-90e61a1bdf4b)
 
 See why Linus Torvalds does not commit on GitHub [here](https://github.com/torvalds/linux/pull/17). 
+
+See other exciting facts at [Repository Hunter](http://repository-hunter.herokuapp.com/).
+
+If you like this, give a :star2: 
+
